@@ -12,13 +12,12 @@ export default function About() {
     { name: 'NextJs', image: '/images/about/NextJS.png' },
     { name: 'Python', image: '/images/about/python.png' },
     { name: 'ExpressJS', image: '/images/about/express.jpeg' },
-    { name: 'Azure', image: '/images/about/azure.jpeg' },
+    { name: 'MySql', image: '/images/about/mysql.png' },
     { name: 'PostgreSQL', image: '/images/about/postgreSQL.png' },
     { name: 'HTML', image: '/images/about/html.png' },
     { name: 'CSS', image: '/images/about/css.png' },
-    { name: 'Java', image: '/images/about/java.png' },
-    { name: 'JavaScript', image: '/images/about/JavaScript.png' },
-    { name: 'Figma', image: '/images/about/figma.png' }
+    { name: 'JavaScript', image: '/images/about/JavaScript.png' }
+    
   ]
 
   useEffect(() => {
@@ -58,7 +57,7 @@ export default function About() {
           </h2>
           <div className="w-20 h-1 bg-blue-500 mx-auto mb-6"></div>
           <p className="text-lg text-slate-300 max-w-2xl mx-auto px-4">
-            Get to know more about my journey, skills, and passion for technology
+            Get to know more about my journey, skills, and passion for data and technology
           </p>
         </div>
 
@@ -89,25 +88,19 @@ export default function About() {
               </h1>
               <p className="text-base sm:text-lg mb-6 text-center">
                 <span className="shiny-text-navy-grey">
-                  Final-year Information Technology Student at Gadjah Mada University
+                  Graduate with a Bachelor’s degree in Information Technology from the Faculty of Engineering at UGM
                 </span>
               </p>
             </div>
             
             <div className={`mb-8 transform transition-all duration-500 delay-150 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
               <p className="text-slate-300 mb-4 leading-relaxed text-sm sm:text-base">
-                Hello! I'm Tsabitah, a results-driven and detail-oriented final-year Information Tehnology student at Gadjah Mada University. 
-                I have a strong foundation in data analysis and back-end development, with hands-on experience 
-                in machine learning, data science, full-stack development, and currently interested in IT audit and risk management. 
-                My passion lies in leveraging data to drive strategic decisions and building scalable, user-centric solutions. 
-                Known for my adaptability and problem-solving skills, I thrive 
-                in dynamic environments and enjoy turning complex data into actionable insights.
+                Hello! I'm Tsabitah, An analytical and detail-oriented graduate with a Bachelor’s degree in Information Technology from the Faculty of Engineering at UGM, with strong expertise in data visualization, database management, and statistical analysis. With a proven track record in data analysis, statistical processing, and web-based system development (including an internship at the Bantul Regency Central Statistics Agency and several operational data analysis projects). I have a deep passion for working as a Data Analyst to transform complex data into accurate insights to support strategic decision-making. I am detail-oriented, adaptable, and ready to make an optimal contribution in a dynamic work environment.
               </p>
               
               <p className="text-slate-300 mb-8 leading-relaxed text-sm sm:text-base">
-                I specialize in data analysis and modern back-end technologies, with my expertise strengthened by hands-on experience in 
-                machine learning algorithms and full-stack development. This technical proficiency, combined with my ability to analyze data 
-                and translate it into strategic decisions,allows me to contribute effectively across various roles, including those 
+                Specialize in data analysis and modern back-end technologies. This technical proficiency, combined with my ability to analyze data 
+                and translate it into strategic decisions, allows me to contribute effectively across various roles, including those 
                 focused on IT audit and risk management. I am always eager to stay updated with industry advancements, 
                 collaborate on impactful projects, and continuously refine my skill set to drive growth and innovation.
               </p>
@@ -151,25 +144,19 @@ export default function About() {
               </h1>
               <p className="text-lg lg:text-xl mb-8">
                 <span className="shiny-text-navy-grey">
-                  Final-year Information Technology Student at Gadjah Mada University
+                  Graduate with a Bachelor’s degree in Information Technology from the Faculty of Engineering at UGM
                 </span>
               </p>
             </div>
             
             <div className={`mb-8 transform transition-all duration-700 delay-200 ${isVisible ? 'translate-x-0 opacity-100' : '-translate-x-full opacity-0'}`}>
               <p className="text-slate-300 mb-4 leading-relaxed text-sm lg:text-base">
-                Hello! I'm Tsabitah, a results-driven and detail-oriented final-year Information Tehnology student at Gadjah Mada University. 
-                I have a strong foundation in data analysis and back-end development, with hands-on experience 
-                in machine learning, data science, full-stack development, and currently interested in IT audit and risk management. 
-                My passion lies in leveraging data to drive strategic decisions and building scalable, user-centric solutions. 
-                Known for my adaptability and problem-solving skills, I thrive 
-                in dynamic environments and enjoy turning complex data into actionable insights.
+                Hello! I'm Tsabitah, An analytical and detail-oriented graduate with a Bachelor’s degree in Information Technology from the Faculty of Engineering at UGM, with strong expertise in data visualization, database management, and statistical analysis. With a proven track record in data analysis, statistical processing, and web-based system development (including an internship at the Bantul Regency Central Statistics Agency and several operational data analysis projects). I have a deep passion for working as a Data Analyst to transform complex data into accurate insights to support strategic decision-making. I am detail-oriented, adaptable, and ready to make an optimal contribution in a dynamic work environment.
               </p>
               
               <p className="text-slate-300 mb-8 leading-relaxed text-sm lg:text-base">
-                I specialize in data analysis and modern back-end technologies, with my expertise strengthened by hands-on experience in 
-                machine learning algorithms and full-stack development. This technical proficiency, combined with my ability to analyze data 
-                and translate it into strategic decisions,allows me to contribute effectively across various roles, including those 
+                Specialize in data analysis and modern back-end technologies. This technical proficiency, combined with my ability to analyze data 
+                and translate it into strategic decisions, allows me to contribute effectively across various roles, including those 
                 focused on IT audit and risk management. I am always eager to stay updated with industry advancements, 
                 collaborate on impactful projects, and continuously refine my skill set to drive growth and innovation.
               </p>

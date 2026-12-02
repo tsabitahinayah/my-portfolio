@@ -15,15 +15,8 @@ export default function TechnicalSkills() {
       bgGradient: 'from-slate-50 to-blue-50',
       skills: [
         { 
-          name: 'Python', 
-          projects: 'Growmate',
-          subjects: 'Fundamental Basic Science, Data Engineering, Machine Learning, Basic Programming',
-          specialty: 'Data Science & ML',
-          iconColor: 'bg-yellow-500'
-        },
-        { 
           name: 'TypeScript', 
-          projects: 'My Portfolio, Lost it Find it',
+          projects: 'My Portfolio, Digital Queue System',
           subjects: 'Web Application Development, Application and Information Integration',
           specialty: 'Type Safety & Web Dev',
           iconColor: 'bg-blue-500'
@@ -37,7 +30,7 @@ export default function TechnicalSkills() {
         },
         { 
           name: 'HTML/CSS', 
-          projects: 'My Portfolio, Lost it Find it, Growmate',
+          projects: 'My Portfolio, Digital Queue System, Redesign UI Batik Sekar Alur Website',
           subjects: 'Object Oriented Programming, Web Application Development',
           specialty: 'Web Fundamentals',
           iconColor: 'bg-orange-500'
@@ -52,21 +45,21 @@ export default function TechnicalSkills() {
       skills: [
         { 
           name: 'Predictive Analytics', 
-          projects: 'Growmate',
+          projects: 'Digital Queue System',
           subjects: 'Data Engineering, Machine Learning',
           specialty: 'Forecasting Models',
           iconColor: 'bg-green-500'
         },
         { 
           name: 'Data Analysis', 
-          projects: 'All Data Projects',
+          projects: 'Digital Queue System',
           subjects: 'Data Engineering, Data Visualization',
           specialty: 'Insights & Patterns',
           iconColor: 'bg-indigo-500'
         },
         { 
           name: 'Statistical Analysis', 
-          projects: 'Growmate',
+          projects: 'Digital Queue System',
           subjects: 'Probability and Statistics, Statistic',
           specialty: 'Statistical Methods',
           iconColor: 'bg-red-500'
@@ -81,21 +74,21 @@ export default function TechnicalSkills() {
       skills: [
         { 
           name: 'React.js', 
-          projects: 'Lost it Find it',
+          projects: 'Digital Queue System, Redesign UI Batik Sekar Alur Website',
           subjects: 'Web Application Development, Basic Programming, Application and Information Integration',
           specialty: 'Component Architecture',
           iconColor: 'bg-cyan-500'
         },
         { 
           name: 'Next.js', 
-          projects: 'Back-end Borobudur Project, Lost it Find it',
+          projects: 'Back-end Borobudur Project, Redesign UI Batik Sekar Alur Website',
           subjects: 'Web Application Development, Application and Information Integration',
           specialty: 'Full-Stack Framework',
           iconColor: 'bg-black'
         },
         { 
           name: 'Express.js', 
-          projects: 'Back-end Borobudur Project, Lost it Find it',
+          projects: 'Back-end Borobudur Project',
           subjects: 'Application and Information Integration, Web Application Development',
           specialty: 'Python Web Framework',
           iconColor: 'bg-green-600'
@@ -109,16 +102,16 @@ export default function TechnicalSkills() {
       bgGradient: 'from-blue-50 to-slate-50',
       skills: [
         { 
-          name: 'PostgreSQL', 
-          projects: 'Growmate, Shayou Shop',
+          name: 'MySQL', 
+          projects: 'Digital Queue System',
           subjects: 'Data Structure Algorithm, Data Engineering',
           specialty: 'Relational Database',
           iconColor: 'bg-blue-600'
         },
         { 
           name: 'Database Design', 
-          projects: 'All Database Projects',
-          subjects: 'Data Structure Algorithm, Data Engineering',
+          projects: 'Digital Queue System',
+          subjects: 'Data Structure Algorithm',
           specialty: 'Schema Architecture',
           iconColor: 'bg-purple-600'
         }
@@ -130,16 +123,9 @@ export default function TechnicalSkills() {
       gradient: 'from-slate-600 via-blue-700 to-slate-800',
       bgGradient: 'from-slate-50 to-blue-50',
       skills: [
-        { 
-          name: 'Figma', 
-          projects: 'All Web Projects',
-          subjects: 'Web Application Development',
-          specialty: 'Design Systems',
-          iconColor: 'bg-pink-500'
-        },
-        { 
+                { 
           name: 'UI/UX Design', 
-          projects: 'Lost it FInd it, Growmate',
+          projects: 'Digital Queue System, Redesign UI Batik Sekar Alur Website, My Portfolio',
           subjects: 'Web Application Development, Human Computer Interaction',
           specialty: 'User Experience',
           iconColor: 'bg-indigo-600'

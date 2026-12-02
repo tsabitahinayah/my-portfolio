@@ -6,30 +6,28 @@ export default function Skills() {
     {
       title: 'Frontend',
       skills: [
-        { name: 'React', level: 90 },
-        { name: 'Next.js', level: 85 },
-        { name: 'TypeScript', level: 80 },
-        { name: 'Tailwind CSS', level: 95 },
-        { name: 'JavaScript', level: 90 }
+        { name: 'React', level: 75 },
+        { name: 'Next.js', level: 70 },
+        { name: 'TypeScript', level: 70 },
+        { name: 'Tailwind CSS', level: 75 },
+        { name: 'JavaScript', level: 75 }
       ]
     },
     {
       title: 'Backend',
       skills: [
-        { name: 'Node.js', level: 85 },
-        { name: 'Python', level: 75 },
-        { name: 'PostgreSQL', level: 70 },
+        { name: 'Node.js', level: 70 },
+        { name: 'PHP', level: 70 },
+        { name: 'MySQL', level: 70 },
         { name: 'MongoDB', level: 70 },
-        { name: 'Express.js', level: 90 }
+        { name: 'Express.js', level: 80 }
       ]
     },
     {
       title: 'Tools & Others',
       skills: [
-        { name: 'Git', level: 85 },
-        { name: 'AWS', level: 60 },
-        { name: 'Azure', level: 85 },
-        { name: 'Figma', level: 80 },
+        { name: 'Git', level: 80 },
+        { name: 'Figma', level: 75 },
         { name: 'Vercel', level: 90 },
         { name: 'Insight Maker', level: 85 }
       ]

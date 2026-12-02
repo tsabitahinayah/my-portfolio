@@ -6,6 +6,26 @@ export default function OrganisationalExperience() {
   const experiences = [
     {
       id: 1,
+      title: "Integration of Statistical Processing and Dissemination Intern at BPS Bantul",
+      company: "Gadjah Mada Open Internasional Karate Championship Gadjah Mada University",
+      duration: "April - June 2026",
+      logo: "/images/certificate/bps.png",
+      position: "left",
+      jobDescriptions: [
+        "During the internship, played a role in helping to improve the performance of the IPDS section.", 
+        "Contributed to completing the daily tasks of the IPDS section, including updating data for the Bantul Regency BPS website, working on one labor statistics publication in collaboration with the social statistics section, and creating data visualizations needed for website updates and publications.", 
+        "Completed 2  projects during my internship: one involved the development of a digital queueing system, and the other involved the UI redesign of the Batik Sekar Alur website, a service developed by the Bantul Regency BPS."
+      ],
+      certificates: [
+        "/images/organisasi/bps.png",
+        "/images/organisasi/bps1.jpeg",
+        "/images/organisasi/bps2.jpeg",
+        "/images/organisasi/bps3.jpeg",
+        "/images/organisasi/bps4.jpeg"
+      ]
+    },
+    {
+      id: 2,
       title: "Medical Division Staff - Gadjah Mada Open Internasional Karate Championship II 2025",
       company: "Gadjah Mada Open Internasional Karate Championship Gadjah Mada University",
       duration: "February 2025",
@@ -23,7 +43,7 @@ export default function OrganisationalExperience() {
       ]
     },
     {
-      id: 2,
+      id: 3,
       title: "Medical Division Staff - PORSENIGAMA",
       company: "FORKOM UKM Gadjah Mada University",
       duration: "August 2024 - December 2024",
@@ -41,7 +61,7 @@ export default function OrganisationalExperience() {
       ]
     },
     {
-      id: 3,
+      id: 4,
       title: "Equipment, Logistic, adn Consumption Division Staff - Pionir Kesatria FT 2024",
       company: "Faculty of Engineering Gadjah Mada University",
       duration: "May 2024 - August 2024",
@@ -59,7 +79,7 @@ export default function OrganisationalExperience() {
       ]
     },
     {
-      id: 4,
+      id: 5,
       title: "Head of Production Division",
       company: "FORKOMMI Gadjah Mada University",
       duration: "August 2023 - June 2024",
@@ -73,7 +93,7 @@ export default function OrganisationalExperience() {
       ]
     },
     {
-      id: 5,
+      id: 6,
       title: "Treasurer - MINANGFEST",
       company: "FORKOMMI Gadjah Mada University",
       duration: "September 2023 - November 2023",
@@ -295,7 +315,7 @@ export default function OrganisationalExperience() {
         {/* Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-serif font-bold mb-4">
-            Some of <span className="text-emerald-400">Organizational Experience</span>
+            Some of <span className="text-emerald-400">Work and Organizational Experience</span>
           </h2>
         </div>
 

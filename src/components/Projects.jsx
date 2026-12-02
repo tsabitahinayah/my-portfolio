@@ -5,6 +5,45 @@ import { useState, useEffect } from 'react'
 export default function Projects() {
   const projects = [
     {
+      title: 'Redesign UI Batik Sekar Alur Website',
+      description: [
+        'The Batik Sekar Alur website is one of the services developed by the Bantul Central Statistics Agency (BPS Bantul) to serve as a platform for documenting one of the statistical programs of the “Desa Cantik” (Statistics-Loving Village) initiative.',
+        'Redesigning the old website, which still uses Google Sites, into a website with a more responsive user interface.',
+        'Development of a user interface using the Next.js framework to build the front-end with JavaScript, then integrated with Vercel to create a demo for the IPDS section staff as stakeholders in this project.'
+      ],
+      client: 'Client : BPS Bantul Regency IPDS Section, Bantul Regency Statistics Agency (BPS Kabupaten Bantul)',
+      images: [
+        '/images/projects/g1.png',
+        '/images/projects/g2.png',
+        '/images/projects/g3.png',
+        '/images/projects/g4.png',
+        '/images/projects/g5.png',
+        '/images/projects/g6.png',
+        '/images/projects/g7.png'
+      ],
+      tags: ['Javascript', 'TypeScript', 'CSS', 'Next.js', 'Vercel'],
+      githubUrl: 'https://github.com/tsabitahinayah/Redesign-UI-Website-Batik-Sekar-Alur'
+    },
+    {
+      title: 'Digital Queue System',
+      description: [
+        'Digitizing the queue system, which was previously manual and relied on receptionists, into a web-based queue system.',
+        'The system is designed to be user-friendly, allowing users to easily take a queue number and check their queue status online.',
+        'The system also provides a dashboard for the receptionists to manage the queue and monitor the status of each user in real-time.',
+        'Full-stack development for the back-end using PHP, the front-end using JavaScript, and the database using MySQL, as well as integration with Laragon.',
+        'This project is one of the evaluation criteria that helps the Bantul Regency Statistics Agency (BPS) improve the quality of government services for the people of Bantul Regency.'
+      ],
+      client: 'Client : BPS Bantul Regency IPDS Section, Bantul Regency Statistics Agency (BPS Kabupaten Bantul)',
+      images: [
+        '/images/projects/h1.png',
+        '/images/projects/h2.png',
+        '/images/projects/h3.png',
+        '/images/projects/h4.png'
+      ],
+      tags: ['PHP', 'CSS', 'MySQL', 'Laragon'],
+      githubUrl: 'https://github.com/tsabitahinayah/Sistem-Antrian-BPS-Kabupaten-Bantul'
+    },
+    {
       title: 'Back-end Borobudur Capture Project',
       description: 'Backend service for the Borobudur relief image acquisition project. This system handles image and metadata uploads from STM32 devices, manages photo capture sessions, and provides endpoints for data validation and retrieval.',
       client: 'Client : Requirements for the capstone project of the Department of Electrical Engineering and Information Technology of Gadjah Mada Univeristy',
@@ -13,35 +52,7 @@ export default function Projects() {
         '/images/projects/f1.png'
       ],
       tags: ['Javascript', 'Express.js', 'Next.js', 'MongoDB', 'Azure Blob Storage'],
-      githubUrl: 'https://github.com/tsabitahinayah/borobudur-capture-backend.git',
-      status: 'ongoing'
-    },
-    {
-      title: 'Growmate',
-      description: 'GrowMate is a web-based platform that provides sales trend analysis features across various social media platforms, provides sales data analysis for merchants, and offers a stock management system that evaluates stock levels to help merchants optimize their product sales. A website that can analyze historical sales data and market trends to provide stock management recommendations will be a relevant solution for MSME owners in the retail, reseller, and FMCG industries.',
-      images: [
-        '/images/projects/a1.png',
-        '/images/projects/a2.png',
-        '/images/projects/a3.png',
-        '/images/projects/a4.png',
-        '/images/projects/a5.png'
-      ],
-      tags: ['Javasript', 'Python', 'PostgreSQL', 'CSS', 'Tailwind CSS'],
-      projectType: 'contact',
-    },
-    {
-      title: 'Lost it Find it',
-      description: 'Lost It Find It is a web application designed to help students search for or report lost or found items on campus. This application allows users to upload information about found items and search for their lost items. This project was developed as part of a final assignment for the Web Application Development course.',
-      images: [
-        '/images/projects/b1.png',
-        '/images/projects/b2.png',
-        '/images/projects/b3.png',
-        '/images/projects/b4.png',
-        '/images/projects/b5.png',
-        '/images/projects/b6.png'
-      ],
-      tags: ['Typescript', 'Javascript', 'MongoDB', 'Next.js', 'Express.js', 'CSS'],
-      projectType: 'contact',
+      githubUrl: 'https://github.com/tsabitahinayah/borobudur-capture-backend'
     },
     {
       title: 'Portfolio Website',
@@ -72,19 +83,6 @@ export default function Projects() {
         '/images/projects/d1.png'
       ],
       tags: ['Insight Maker', 'Modelling and Simulation'],
-      projectType: 'contact'
-    },
-    {
-      title: 'Shayou Shop',
-      description: 'Shayou Shop was created as a final project for the Object-Oriented Programming course. The application is a food ordering system for the Shayou shop.',
-      images: [
-        '/images/projects/e1.png',
-        '/images/projects/e2.png',
-        '/images/projects/e3.png',
-        '/images/projects/e4.png',
-        '/images/projects/e5.png'
-      ],
-      tags: ['Javascript', 'PosgreSQL'],
       projectType: 'contact'
     }
   ]

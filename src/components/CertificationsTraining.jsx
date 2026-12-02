@@ -90,7 +90,57 @@ export default function CertificationsTraining() {
       skills: ['Python', 'Foundational Python Syntax', 'Problem Solving'],
       icon: '/images/certificate/cisco.jpeg',
       image: '/images/certificate/Completion Python 1 by Cisco.jpg' // Menggunakan 'image'
-    }
+    },
+    {
+      title: 'Data Visualization for Official Statistics',
+      organization: 'Badan Pusat Statistik (BPS) - Statistics Indonesia',
+      date: 'May 2026',
+      type: 'Certification',
+      description: 'A Certificate of Course Completion is awarded for successfully completing training at the Indonesian Central Statistics Agency’s (BPS) education and training center during an internship at the Bantul Regency BPS.',
+      skills: ['Python', 'Statistical Data Visualization', 'Data Analysis'],
+      icon: '/images/certificate/bps.png',
+      image: '/images/certificate/Data Visualization for Official Statistics.png' // Menggunakan 'image'
+    },
+    {
+      title: 'Exploratory Data Analysis',
+      organization: 'Badan Pusat Statistik (BPS) - Statistics Indonesia',
+      date: 'May 2026',
+      type: 'Certification',
+      description: 'A Certificate of Course Completion is awarded for successfully completing training at the Indonesian Central Statistics Agency’s (BPS) education and training center during an internship at the Bantul Regency BPS.',
+      skills: ['Python', 'Exploration and Data Analysis', 'Data Analysis'],
+      icon: '/images/certificate/bps.png',
+      image: '/images/certificate/Eksplorasi dan Analisis Data BPS.png' // Menggunakan 'image'
+    },
+    {
+      title: 'Introduction to ISO 31000-Based Risk Management',
+      organization: 'Badan Pusat Statistik (BPS) - Statistics Indonesia',
+      date: 'May 2026',
+      type: 'Certification',
+      description: 'A Certificate of Course Completion is awarded for successfully completing training at the Indonesian Central Statistics Agency’s (BPS) education and training center during an internship at the Bantul Regency BPS.',
+      skills: ['Python', 'Risk Management', 'Data Analysis'],
+      icon: '/images/certificate/bps.png',
+      image: '/images/certificate/Manajemen Risiko ISO 31000 BPS.png' // Menggunakan 'image'
+    },
+    {
+      title: 'TOEFL ETP (Test of English as a Foreign Language - English Proficiency Test)',
+      organization: 'RSDI UGM',
+      date: 'September 2026',
+      type: 'Certification',
+      description: 'A Certificate of Course Completion is awarded for successfully completing the TOEFL test administered by the RSDI, Faculty of Economics and Business, UGM, with a score of 520.',
+      skills: ['English', 'Foreign Language', 'TOEFL'],
+      icon: '/images/certificate/rsdi.png',
+      image: '/images/certificate/toefl.png' // Menggunakan 'image'
+    },
+    {
+      title: 'Data Analysis : Fullstack Intensive Bootcamp',
+      organization: 'MySkill Digital',
+      date: 'November 2026',
+      type: 'Certification',
+      description: 'A Certificate of Course Completion is awarded for successfully completing the boot camp training program to prepare participants to become data analysts, covering topics from the basics to their application in specific case studies during the bootcamp training program.',
+      skills: ['Python', 'Data Analysis', 'Data Visualization', 'Dashboard', 'SQL', 'Data Science'],
+      icon: '/images/certificate/myskill.png',
+      image: '/images/certificate/myskill1.png' // Menggunakan 'image'
+    },
   ]
 
   useEffect(() => {

@@ -11,10 +11,10 @@ export default function Hero() {
   const [isDeleting, setIsDeleting] = useState(false)
   const [textIndex, setTextIndex] = useState(0)
   
-  const fullText = "Data Analyst | Web Developer"
+  const fullText = "Data Analyst | Data Entusiast"
 
   const profileImages = [
-    '/images/hero/profile3.png',
+    '/images/hero/image.png',
     '/images/hero/profile2.png'
   ]
 
@@ -76,8 +76,8 @@ export default function Hero() {
 
   const quickStats = [
     { label: 'Information Technology', sublabel: 'Majoring', icon: Code },
-    { label: '7 Projects', sublabel: 'Total Projects', icon: FileText },
-    { label: '3.10 / 4.00', sublabel: 'GPA', icon: Settings }
+    { label: '6 Projects', sublabel: 'Total Projects', icon: FileText },
+    { label: '3.07 / 4.00', sublabel: 'GPA', icon: Settings }
   ]
 
   const socialLinks = [
@@ -111,7 +111,7 @@ export default function Hero() {
                   <img
                     key={index}
                     src={image}
-                    alt={`Syahira Profile ${index + 1}`}
+                    alt={`Tsabitah Profile ${index + 1}`}
                     className={`w-full h-full object-cover absolute inset-0 transition-opacity duration-500 ${
                       index === currentImageIndex ? 'opacity-100' : 'opacity-0'
                     }`}
@@ -191,7 +191,7 @@ export default function Hero() {
 
             {/* Action Button - Responsive */}
             <a
-              href="https://drive.google.com/file/d/1InBt7-LyEYDtFWzZhBHaEsK7q2yAWL8b/view?usp=sharing"
+              href="https://drive.google.com/file/d/11lv71utI6DExEudJ_pvWzudTxUqLv3iU/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
             >
