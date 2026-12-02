@@ -7,7 +7,7 @@ export default function OrganisationalExperience() {
     {
       id: 1,
       title: "Integration of Statistical Processing and Dissemination Intern at BPS Bantul",
-      company: "Gadjah Mada Open Internasional Karate Championship Gadjah Mada University",
+      company: "Badan Pusat Statistik (BPS) Kabupaten Bantul",
       duration: "April - June 2026",
       logo: "/images/organisasi/logobpsri.png",
       position: "right",
