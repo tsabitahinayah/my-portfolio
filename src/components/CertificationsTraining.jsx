@@ -99,7 +99,7 @@ export default function CertificationsTraining() {
       description: 'A Certificate of Course Completion is awarded for successfully completing training at the Indonesian Central Statistics Agency’s (BPS) education and training center during an internship at the Bantul Regency BPS.',
       skills: ['Python', 'Statistical Data Visualization', 'Data Analysis'],
       icon: '/images/certificate/logobpsri.png',
-      image: '/images/certificate/Data Visualization for Official Statistics.png' // Menggunakan 'image'
+      image: '/images/certificate/Data Visualization BPS.png' // Menggunakan 'image'
     },
     {
       title: 'Exploratory Data Analysis',
