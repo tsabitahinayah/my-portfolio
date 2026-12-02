@@ -14,7 +14,8 @@ export default function Hero() {
   const fullText = "Data Analyst | Data Entusiast"
 
   const profileImages = [
-    '/images/hero/image.jpg'
+    '/images/hero/image.jpg',
+    '/images/hero/profile3.png'
   ]
 
   useEffect(() => {
