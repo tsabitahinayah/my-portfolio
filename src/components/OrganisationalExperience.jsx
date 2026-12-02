@@ -9,8 +9,8 @@ export default function OrganisationalExperience() {
       title: "Integration of Statistical Processing and Dissemination Intern at BPS Bantul",
       company: "Gadjah Mada Open Internasional Karate Championship Gadjah Mada University",
       duration: "April - June 2026",
-      logo: "/images/certificate/bps.png",
-      position: "left",
+      logo: "/images/organisasi/logobpsri.png",
+      position: "right",
       jobDescriptions: [
         "During the internship, played a role in helping to improve the performance of the IPDS section.", 
         "Contributed to completing the daily tasks of the IPDS section, including updating data for the Bantul Regency BPS website, working on one labor statistics publication in collaboration with the social statistics section, and creating data visualizations needed for website updates and publications.", 

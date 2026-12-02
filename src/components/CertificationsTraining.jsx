@@ -98,7 +98,7 @@ export default function CertificationsTraining() {
       type: 'Certification',
       description: 'A Certificate of Course Completion is awarded for successfully completing training at the Indonesian Central Statistics Agency’s (BPS) education and training center during an internship at the Bantul Regency BPS.',
       skills: ['Python', 'Statistical Data Visualization', 'Data Analysis'],
-      icon: '/images/certificate/bps.png',
+      icon: '/images/certificate/logobpsri.png',
       image: '/images/certificate/Data Visualization for Official Statistics.png' // Menggunakan 'image'
     },
     {
@@ -108,7 +108,7 @@ export default function CertificationsTraining() {
       type: 'Certification',
       description: 'A Certificate of Course Completion is awarded for successfully completing training at the Indonesian Central Statistics Agency’s (BPS) education and training center during an internship at the Bantul Regency BPS.',
       skills: ['Python', 'Exploration and Data Analysis', 'Data Analysis'],
-      icon: '/images/certificate/bps.png',
+      icon: '/images/certificate/logobpsri.png',
       image: '/images/certificate/Eksplorasi dan Analisis Data BPS.png' // Menggunakan 'image'
     },
     {
@@ -118,7 +118,7 @@ export default function CertificationsTraining() {
       type: 'Certification',
       description: 'A Certificate of Course Completion is awarded for successfully completing training at the Indonesian Central Statistics Agency’s (BPS) education and training center during an internship at the Bantul Regency BPS.',
       skills: ['Python', 'Risk Management', 'Data Analysis'],
-      icon: '/images/certificate/bps.png',
+      icon: '/images/certificate/logobpsri.png',
       image: '/images/certificate/Manajemen Risiko ISO 31000 BPS.png' // Menggunakan 'image'
     },
     {
@@ -138,7 +138,7 @@ export default function CertificationsTraining() {
       type: 'Certification',
       description: 'A Certificate of Course Completion is awarded for successfully completing the boot camp training program to prepare participants to become data analysts, covering topics from the basics to their application in specific case studies during the bootcamp training program.',
       skills: ['Python', 'Data Analysis', 'Data Visualization', 'Dashboard', 'SQL', 'Data Science'],
-      icon: '/images/certificate/myskill.png',
+      icon: '/images/certificate/logomyskill.png',
       image: '/images/certificate/myskill1.png' // Menggunakan 'image'
     },
   ]

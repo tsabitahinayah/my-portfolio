@@ -27,7 +27,7 @@ export default function Contact() {
     {
       icon: <MapPin size={24} />,
       title: 'Location',
-      value: 'Cikarang Utara, Bekasi, Indonesia',
+      value: 'Cikarang Utara, Kab. Bekasi, Indonesia',
       description: 'Available for WFO or WFH',
       link: '#',
       bgColor: 'bg-purple-50',

@@ -69,7 +69,7 @@ export default function About() {
               <div className="bg-slate-600 rounded-xl p-3 text-center">
                 <div className="w-full aspect-square bg-slate-500 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
                   <Image 
-                    src="/images/about/profile.png"
+                    src="/images/about/profile.jpg"
                     alt="Profile Image"
                     width={300}
                     height={300}
